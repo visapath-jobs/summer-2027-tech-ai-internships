@@ -209,6 +209,17 @@
     "apply_url": "https://talents.hikma.com/us/en/job/13090"
   },
   {
+    "company": "Meijer",
+    "title": "Data Science Intern - Summer 2027",
+    "location": "Grand Rapids, MI",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-24T00:00:00Z",
+    "apply_url": "https://meijer.wd5.myworkdayjobs.com/meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579"
+  },
+  {
     "company": "Realm Labs",
     "title": "Machine Learning Research Intern (Spring/Summer 2027)",
     "location": "Sunnyvale, USA",
@@ -517,39 +528,6 @@
     "apply_url": "https://bostonscientific.eightfold.ai/careers/job/563602813927174"
   },
   {
-    "company": "Ciena",
-    "title": "Software Engineering Internship (Summer 2027)",
-    "location": "UK- Edinburgh - 19A Canning St",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://ciena.wd5.myworkdayjobs.com/careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286"
-  },
-  {
-    "company": "IBM",
-    "title": "Intern Quality Engineer – Software Testing and Automation – 2027",
-    "location": "Bedford, Nova Scotia, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146957"
-  },
-  {
-    "company": "Samsung Electronics",
-    "title": "Sales Data Analyst Intern",
-    "location": "6625 Excellence Way, Plano, TX, USA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "stated_no",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815"
-  },
-  {
     "company": "Setpoint Medical Corporation",
     "title": "Software/Firmware Engineering Internship/Co-Op",
     "location": "Valencia, CA, US",
@@ -658,6 +636,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-18T00:00:00Z",
     "apply_url": "https://qualcomm.eightfold.ai/careers/job/446722813260"
+  },
+  {
+    "company": "Motorola Solutions",
+    "title": "2027 Software Engineering Summer Internship",
+    "location": "Plantation, FL",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125"
   },
   {
     "company": "Oxford Nanopore Technologies",
@@ -867,6 +856,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-12T00:19:22Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/xeNXWK/jobs/software-engineer-summer-2027-intern_us_q6ipvjnj"
+  },
+  {
+    "company": "Salesforce",
+    "title": "Summer 2027 Intern - Software Engineer (Security/Government)",
+    "location": "United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-12T00:19:02Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/xeNXWK/jobs/summer-2027-intern-software-engineer-security-government_san-francisco_r64ik7ag"
   },
   {
     "company": "Forward Networks",
@@ -1188,6 +1188,17 @@
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548"
   },
   {
+    "company": "Bandwidth",
+    "title": "Software Engineer Intern (Voice) - Summer 2027",
+    "location": "Raleigh, NC",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-25T01:39:20Z",
+    "apply_url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414444"
+  },
+  {
     "company": "Sigma Computing",
     "title": "Product Design Graduate Intern (Summer 2027)",
     "location": "San Francisco, United States",
@@ -1505,17 +1516,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-04T18:57:33Z",
     "apply_url": "https://career.quantum-systems.com/o/intern-machine-learning-12-months-mfd/c/new"
-  },
-  {
-    "company": "Roku",
-    "title": "Software Engineering Internship Program (Summer 2027)",
-    "location": "Manchester, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-04T11:59:03Z",
-    "apply_url": "https://www.weareroku.com/jobs/8345967?gh_jid=8345967"
   },
   {
     "company": "Focus on the Family",
