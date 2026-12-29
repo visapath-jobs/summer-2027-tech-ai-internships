@@ -1,16 +1,5 @@
 [
   {
-    "company": "Capstone Research Corporation",
-    "title": "Software Engineer Intern",
-    "location": "Colorado Springs, CO, USA, 80901",
-    "country": "US",
-    "salary": "USD 25+/hour",
-    "visa_status": "unknown",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://capstoneresearchcorp.isolvedhire.com/jobs/1926417"
-  },
-  {
     "company": "OpusClip",
     "title": "AI Product Manager Intern",
     "location": "Mountain View",
@@ -77,6 +66,17 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/1DOvW0/jobs/machine-learning-engineer-intern-summer-2027_menlo-park-ca_yp4zge5c"
   },
   {
+    "company": "Rescale",
+    "title": "Intern - Software Engineer, AI",
+    "location": "Remote (United States)",
+    "country": "US",
+    "salary": "USD 48.45/hour",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-04T20:14:27Z",
+    "apply_url": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application"
+  },
+  {
     "company": "Apex Technology, Inc.",
     "title": "Software Engineering Internship, Test & Automation (Summer 2027)",
     "location": "Los Angeles",
@@ -108,6 +108,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-11-23T23:36:43Z",
     "apply_url": "https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605/application"
+  },
+  {
+    "company": "Scale AI",
+    "title": "Machine Learning Research Intern (Summer 2027)",
+    "location": "San Francisco, United States",
+    "country": "US",
+    "salary": "USD 120,000–150,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-19T00:16:41Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/NVvUnD/jobs/machine-learning-research-intern-summer-2027_new-york_temisosg"
   },
   {
     "company": "SubCom",
@@ -374,94 +385,6 @@
     "apply_url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963"
   },
   {
-    "company": "AeroVironment",
-    "title": "Machine Learning Engineering Intern",
-    "location": "Centreville, VA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://avav.wd1.myworkdayjobs.com/avav/job/Centreville-VA/Machine-Learning-Engineering-Intern_8941"
-  },
-  {
-    "company": "Northwell",
-    "title": "Software Engineer Intern, Urology",
-    "location": "Lake Success, Nassau, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207157"
-  },
-  {
-    "company": "Rio Tinto",
-    "title": "Intern-Data Engineer",
-    "location": "Superior",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://riotinto.wd3.myworkdayjobs.com/RioTinto_Careers/job/Superior/Intern-Data-Engineer_R73032"
-  },
-  {
-    "company": "Savannah River National Laboratory",
-    "title": "Global Security Software Engineer ASPIRE Undergraduate Intern",
-    "location": "Aiken, SC, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "stated_no",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274"
-  },
-  {
-    "company": "State Street",
-    "title": "Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
-    "location": "Boston, Massachusetts | Quincy, Massachusetts",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460"
-  },
-  {
-    "company": "The Alexander Group, Inc",
-    "title": "Associate Commercial Data Science Intern",
-    "location": "New York, NY, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T18:37:11Z",
-    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/2165194"
-  },
-  {
-    "company": "Microsoft",
-    "title": "Research Intern - MSR AI Interaction and Learning",
-    "location": "Mountain View, CA, US; Redmond, WA, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-21T18:31:24Z",
-    "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557141753"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Data Science Intern, Summer 2027",
-    "location": "Broomfield, Colorado, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T18:07:22Z",
-    "apply_url": "https://jobs.baesystems.com/global/en/job/130197BR"
-  },
-  {
     "company": "Oscar Health",
     "title": "Product Design Intern",
     "location": "New York, New York, United States",
@@ -495,6 +418,17 @@
     "apply_url": "https://bostonscientific.eightfold.ai/careers/job/563602813927174"
   },
   {
+    "company": "State Street",
+    "title": "Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+    "location": "Boston, Massachusetts, United States of America",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-21T00:00:00Z",
+    "apply_url": "https://careers.statestreet.com/global/en/job/R-802460"
+  },
+  {
     "company": "Setpoint Medical Corporation",
     "title": "Software/Firmware Engineering Internship/Co-Op",
     "location": "Valencia, CA, US",
@@ -504,6 +438,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-19T18:54:05Z",
     "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4746318"
+  },
+  {
+    "company": "Copart",
+    "title": "Software Engineer Intern",
+    "location": "Dallas, TX - Headquarters",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-19T00:00:00Z",
+    "apply_url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397"
   },
   {
     "company": "Capital One",
@@ -913,6 +858,17 @@
     "apply_url": "https://careers-uhsinc.icims.com/jobs/399694/login"
   },
   {
+    "company": "Pinterest",
+    "title": "Software Engineer Intern (AI Enablement, USA)",
+    "location": "Seattle, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-10T00:19:31Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/qbYqoJ/jobs/software-engineer-intern-ai-enablement-usa_san-francisco_nmjkqje2"
+  },
+  {
     "company": "NVIDIA",
     "title": "Research Intern, AI Agent Evaluation and Generation - Summer 2027",
     "location": "US, CA, Santa Clara",
@@ -946,6 +902,17 @@
     "apply_url": "https://apply-hourly-internationalmotors.icims.com/jobs/62123/entry-level-autonomous-vehicle-validation-test-engineer-data-analyst-intern/job?hub=9&in_iframe=1"
   },
   {
+    "company": "GoFundMe",
+    "title": "Software Engineer Intern (Summer 2027)",
+    "location": "San Francisco, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-09T00:11:47Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/iz6A9J/jobs/software-engineer-intern-summer-2027_san-francisco_vh5iwlb6"
+  },
+  {
     "company": "BioMarin Pharmaceutical Inc.",
     "title": "Intern, Data Management Science",
     "location": "remote, United States",
@@ -955,6 +922,28 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-09T00:00:00Z",
     "apply_url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT/apply"
+  },
+  {
+    "company": "Viasat",
+    "title": "Software Engineer Intern",
+    "location": "Carlsbad, California, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T21:33:00Z",
+    "apply_url": "https://careers-viasat.icims.com/jobs/12557/login"
+  },
+  {
+    "company": "Medpace, Inc.",
+    "title": "Software QA Test Engineer Intern - Spring 2027",
+    "location": "United States-OH-Cincinnati",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T09:05:00Z",
+    "apply_url": "https://uscareers-medpace.icims.com/jobs/12923/software-qa-test-engineer-intern---spring-2027/job?hub=6&in_iframe=1"
   },
   {
     "company": "Medpace, Inc.",
@@ -1122,6 +1111,17 @@
     "apply_url": "https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745/apply"
   },
   {
+    "company": "Westfield",
+    "title": "Data Science Intern (Summer 2027)",
+    "location": "Westfield Center, OH, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-03T00:00:00Z",
+    "apply_url": "https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/12079"
+  },
+  {
     "company": "AbbVie",
     "title": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
     "location": "North Chicago, IL, us",
@@ -1142,6 +1142,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-02T00:00:00Z",
     "apply_url": "https://synopsys.avature.net/careers/JobDetail/DME-Summer-2027-Intern-19985/19985?businessTitle=Summer+2027+R%26D+Software+Engineering+Internship"
+  },
+  {
+    "company": "Tapestry",
+    "title": "Data Analyst Intern",
+    "location": "Jacksonville, Florida, USA (Jacksonville)",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-02T00:00:00Z",
+    "apply_url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950"
   },
   {
     "company": "NVIDIA",
@@ -1287,6 +1298,28 @@
     "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Eindhoven-Netherlands/Computational---Data-Scientist-for-Transmission-Electron-Microscopy--Materials-Science-_R-01374080"
   },
   {
+    "company": "Danaher",
+    "title": "IT Data Analyst Intern",
+    "location": "Brea, California, United States of America",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-24T00:00:00Z",
+    "apply_url": "https://jobs.danaher.com/global/en/job/R1316675"
+  },
+  {
+    "company": "Federal Home Loan Bank of Indianapolis",
+    "title": "Data Platform Engineer Intern",
+    "location": "Indianapolis",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-23T00:00:00Z",
+    "apply_url": "https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646"
+  },
+  {
     "company": "Riot Games",
     "title": "Machine Learning Engineering Intern (Masters/PhD, Summer 2027)",
     "location": "Los Angeles, United States",
@@ -1318,6 +1351,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-20T17:57:36Z",
     "apply_url": "https://jobs.lever.co/tri/2d9833d5-a940-4862-b13b-a1ecc9378fea/apply"
+  },
+  {
+    "company": "Microsoft",
+    "title": "Research Intern - Deep Learning Group",
+    "location": "Redmond, WA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-19T18:52:03Z",
+    "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557076095"
   },
   {
     "company": "Addepar",
@@ -1373,17 +1417,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-18T22:44:55Z",
     "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003"
-  },
-  {
-    "company": "Scale AI",
-    "title": "Machine Learning Research Intern (Summer 2027)",
-    "location": "New York, NY; San Francisco, CA",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-18T00:00:00Z",
-    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005"
   },
   {
     "company": "Barracuda Networks Inc.",
@@ -1538,6 +1571,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-10T15:14:15Z",
     "apply_url": "https://jobs.picnic.app/nl/vacancies?gh_jid=8164047"
+  },
+  {
+    "company": "Analog Devices",
+    "title": "Machine Learning for Computational Sensing Research Intern",
+    "location": "US, MA, Boston",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-09T00:00:00Z",
+    "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371"
   },
   {
     "company": "Enovation Controls LLC",
@@ -1859,17 +1903,6 @@
     "apply_url": "https://mmc.wd1.myworkdayjobs.com/careers/job/Amsterdam---Strawinskylaan-381/Oliver-Wyman---Data---Analytics-Intern-Analyst----Amsterdam_R_364450-1"
   },
   {
-    "company": "Perplexity AI",
-    "title": "Search Machine Learning Engineer Intern",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-08-29T00:12:37Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/RoCrcC/jobs/search-machine-learning-engineer-intern_london_2m7bkfgl"
-  },
-  {
     "company": "Cotiviti",
     "title": "Intern AI Engineer, Early-Career – LLM Context & Data Layer (Healthcare)",
     "location": "US-Remote",
@@ -2015,13 +2048,13 @@
   {
     "company": "ByteDance",
     "title": "Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start",
-    "location": "Seattle, Washington, United States of America",
+    "location": "San Jose, California, United States of America",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
     "posted_at": null,
-    "apply_url": "https://joinbytedance.com/search/7673608499872827701"
+    "apply_url": "https://joinbytedance.com/search/7673617571165620533"
   },
   {
     "company": "ByteDance",
@@ -2066,17 +2099,6 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/"
-  },
-  {
-    "company": "PACCAR",
-    "title": "Data Analyst Intern - Summer 2027",
-    "location": "McKinney, TX, US, 75069",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/"
   },
   {
     "company": "Stanley Black & Decker",
