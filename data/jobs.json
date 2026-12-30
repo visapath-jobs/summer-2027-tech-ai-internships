@@ -319,17 +319,6 @@
     "apply_url": "https://jobs.smartrecruiters.com/Veolia/744000168774989-manufacturing-software-engineer-intern?oga=true"
   },
   {
-    "company": "Elvio Robotics",
-    "title": "Software Engineer Intern (m/f/d)",
-    "location": "Munich",
-    "country": "DE",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-23T09:13:47Z",
-    "apply_url": "https://wellfound.com/jobs/5388784-venture-ops-intern-m-f-d-clone"
-  },
-  {
     "company": "SPS Commerce",
     "title": "Software Engineer Intern",
     "location": "US MN Minneapolis Office",
@@ -1175,6 +1164,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-02T00:00:00Z",
     "apply_url": "https://nvidia.eightfold.ai/careers/job/893398639895"
+  },
+  {
+    "company": "Keysight Technologies",
+    "title": "Software Engineer, Intern",
+    "location": "Santa Rosa, California, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-01T22:47:00Z",
+    "apply_url": "https://careers-keysight.icims.com/jobs/58488/login"
   },
   {
     "company": "Texas Instruments",
